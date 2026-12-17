@@ -132,7 +132,7 @@ print(ineffectiveness_table)
 With Docker running and the Dev Containers extension installed, open this
 repository in VS Code and run **Dev Containers: Reopen in Container** from
 the Command Palette. Setup installs FAM 450 in editable mode with the
-development dependencies, build, and twine. The container uses Python 3.14
+development dependencies, build, and twine. The container uses Python 3.15
 in `/home/vscode/venv`, separate from any local `.venv`.
 
 Run `python -m pytest` in the container terminal to test the package.

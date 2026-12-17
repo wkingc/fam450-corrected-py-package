@@ -1,7 +1,7 @@
 FROM node:22-bookworm-slim AS codex
 RUN npm install --global @openai/codex && codex --version
 
-FROM python:3.14-slim-bookworm
+FROM python:3.15-slim-bookworm
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git openssh-client ripgrep libstdc++6 \
     && rm -rf /var/lib/apt/lists/* \
