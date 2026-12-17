@@ -2,11 +2,12 @@
 
 [![](https://github.com/wkingc/fam450-corrected-py-package/actions/workflows/python-package.yml/badge.svg)](https://github.com/wkingc/fam450-corrected-py-package/actions/workflows/python-package.yml)
 
-[![](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 
 A Python package to calculate the number of allowed deviations for tests of internal control effectiveness or ineffectiveness following Financial Audit Manual Section 450.
 
 ## Installation
+Version 0.2.0 requires Python 3.11 or newer. For Python 3.9 or 3.10, use `pip install "fam450<0.2"`.
 
 ```bash
 pip install fam450
@@ -119,12 +120,26 @@ print(ineffectiveness_table)
 
 ## Requirements
 
-- Python ≥ 3.9
+- Python ≥ 3.11
 - scipy
 - pandas
 - num2words
 
 ## Development
+
+### VS Code dev container
+
+With Docker running and the Dev Containers extension installed, open this
+repository in VS Code and run **Dev Containers: Reopen in Container** from
+the Command Palette. Setup installs FAM 450 in editable mode with the
+development dependencies, build, and twine. The container uses Python 3.14
+in `/home/vscode/venv`, separate from any local `.venv`.
+
+Run `python -m pytest` in the container terminal to test the package.
+Run `codex` to start the CLI and sign in when prompted. The container also
+requests the Codex and Python extensions for VS Code.
+
+### Local setup
 
 ```bash
 git clone https://github.com/wkingc/fam450-corrected-py-package.git
@@ -150,7 +165,7 @@ If you use this package in your work, please consider citing it:
     author = {Wade K. Copeland},
     title = {{fam450: A Python package to calculate the number of allowed deviations for tests of internal control effectiveness or ineffectiveness}},
     url = {https://pypi.org/project/fam450/},
-    version = {0.1.2},
+    version = {0.2.0},
     year = {2026}
 }
 ```

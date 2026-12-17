@@ -1,0 +1,20 @@
+{
+  "name": "FAM 450",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "runArgs": [
+    "--tmpfs",
+    "${containerWorkspaceFolder}/src/fam450.egg-info:uid=1000,gid=1000"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": ["openai.chatgpt", "ms-python.python"],
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/venv/bin/python",
+        "python.testing.pytestEnabled": true
+      }
+    }
+  },
+  "postCreateCommand": "python -m pip install -e '.[dev]' build twine",
+  "waitFor": "postCreateCommand"
+}
